@@ -1,0 +1,11 @@
+neo4j==5.15.0
+networkx==3.2.1
+pandas==2.1.4
+fastapi==0.109.0
+uvicorn==0.25.0
+pydantic==2.5.3
+python-dotenv==1.0.0
+langchain==0.1.0
+langchain-community==0.0.13
+sentence-transformers==2.2.2
+numpy<2.0.0
